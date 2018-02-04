@@ -1,0 +1,3 @@
+# What's in It for You?
+You will learn about the **energy systems** of the body and it's patterns and interrelated parts. You grasp wholistically how your body and mind works and understand your part in how you create your physical experience whether healthy of sickness. 
+    Daniel shares thoughts and mental processes that reveal the underworkings in your mind and life patterns to give you power to change these patterns by eliminating the unproductive patterns and learn to implement the new healthful patterns. the music works (since it so deeply beautiful) to relax through the entire process and be entertained even making it not just a left brained experience but an artistful and wholistic **spiritual experience**. 
