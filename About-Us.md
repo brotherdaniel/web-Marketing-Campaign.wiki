@@ -1,0 +1,3 @@
+Suzee Utke Master teaching and healing master with Donna Eden the author of energy Medicine by Donna Eden. 
+Suzee has taught thousands who have become energy practitioners and healers all over the country. suzee has been a master for 18 years. 
+Daniel Crothers her partner is a licensed clairvoyant and healing master who can also utilize music being a master of multiple forms of music from classical, Jazz, folk, Rock and New Age genres. daniel acompanies Suzee on her speaking engagements adding another element of artistic genius and mind altering energy. The two of them can take people to other worldy states of reverie and clarity through meditative narration and musical journey. 
